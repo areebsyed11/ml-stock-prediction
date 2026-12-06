@@ -1,0 +1,9 @@
+yfinance
+xgboost
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+notebook

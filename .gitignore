@@ -1,0 +1,5 @@
+data_cache/
+.ipynb_checkpoints/
+__pycache__/
+*.backup.ipynb
+_generate.ipynb
